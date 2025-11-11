@@ -16,7 +16,7 @@ public class LevelManager : MonoBehaviour
     {
         
     }
-    public void RespawnPlayerLayer(){
+    public void RespawnPlayer(){
         FindObjectOfType<PlayerController>().transform.position = CurrentCheckpoint.transform.position;
     } 
 }
