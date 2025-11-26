@@ -60,12 +60,10 @@ public class PlayerController : MonoBehaviour {
     void FixedUpdate()
     {
         grounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, whatIsGround); //this statement calculates when 
-        //exactly the character is considered by Unity's engine to be standing on the ground. 
     }
 
     void Jump()
     {
         GetComponent<Rigidbody2D>().velocity = new Vector2(GetComponent<Rigidbody2D>().velocity.x, jumpHeight); //player character jumps 
-        //vertically along the y-axis without disrupting horizontal walk      
     }
 }

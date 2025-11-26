@@ -4,7 +4,6 @@ using UnityEngine;
 
 public class CameraFollow : MonoBehaviour
 {
-    // Start is called before the first frame update
     public Transform Target;
     public float Cameraspeed;
     public float minX,maxX;
@@ -14,7 +13,6 @@ public class CameraFollow : MonoBehaviour
     {
     }
 
-    // Update is called once per frame
     void FixedUpdate()
     {
         if (Target != null){
